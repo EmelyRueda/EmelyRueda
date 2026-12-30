@@ -15,43 +15,38 @@ I'm particularly interested in AI agents, generative AI, machine learning, and i
 
 ## Featured Projects
 
-### 01 · Local AI Agents
-
-Local AI-powered automation workflows for customer request classification, inventory management, and scheduled restocking reports.
-
-**Technical stack:** n8n · Ollama · Qwen3 · PostgreSQL · JavaScript · Docker
-
-[Explore project →](https://github.com/EmelyRueda/local-ai-agents)
-
-### 02 · Pick & Pay
-
-A computer vision-based smart checkout prototype integrating object detection, temporal detection stabilization, and virtual shopping cart management.
-
-**Technical stack:** Python · YOLOv10 · OpenCV · PyTorch
-
-[Explore project →](https://github.com/EmelyRueda/pick-and-pay)
-
-### 03 · Predictive Analytics & Machine Learning
-
-A collection of machine learning projects exploring classification, regression, decision trees, and time series analysis.
-
-**Technical stack:** Python · Scikit-learn · Pandas · NumPy · Matplotlib · Jupyter Notebook
-
-[Explore project →](https://github.com/EmelyRueda/predictive-analytics-machine-learning)
-
-### 04 · Iris Species Classification
-
-A supervised machine learning project focused on classifying Iris flower species using the K-Nearest Neighbors algorithm.
-
-**Technical stack:** Python · Scikit-learn · Pandas · NumPy
-
-[Explore project →](https://github.com/EmelyRueda/iris-species-classification)
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/EmelyRueda/local-ai-agents">
+        <img src="./assets/local-ai-agents.svg" alt="Local AI Agents" width="100%"/>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/EmelyRueda/pick-and-pay">
+        <img src="./assets/pick-and-pay.svg" alt="Pick and Pay" width="100%"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/EmelyRueda/predictive-analytics-machine-learning">
+        <img src="./assets/predictive-analytics.svg" alt="Predictive Analytics and Machine Learning" width="100%"/>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/EmelyRueda/iris-species-classification">
+        <img src="./assets/iris-classification.svg" alt="Iris Species Classification" width="100%"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Technical Skills
 
-### Programming Languages
+### Programming & Query Languages
 
 ![Python](https://img.shields.io/badge/Python-350E1C?style=flat-square&logo=python&logoColor=F3E9DC)
 ![JavaScript](https://img.shields.io/badge/JavaScript-350E1C?style=flat-square&logo=javascript&logoColor=F3E9DC)
@@ -72,6 +67,8 @@ A supervised machine learning project focused on classifying Iris flower species
 ![Pandas](https://img.shields.io/badge/Pandas-795060?style=flat-square&logo=pandas&logoColor=F3E9DC)
 ![NumPy](https://img.shields.io/badge/NumPy-795060?style=flat-square&logo=numpy&logoColor=F3E9DC)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-795060?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-795060?style=flat-square)
+![Statsmodels](https://img.shields.io/badge/Statsmodels-795060?style=flat-square)
 ![Power BI](https://img.shields.io/badge/Power%20BI-795060?style=flat-square)
 ![Excel](https://img.shields.io/badge/Excel-795060?style=flat-square)
 
@@ -100,7 +97,7 @@ I'm expanding my knowledge in:
 
 - Data cleaning, preparation, and validation
 - Exploratory data analysis
-- SQL and R programming
+- SQL programming
 - Data visualization with Tableau and ggplot2
 - Dashboards and data storytelling
 - Analytical problem-solving
@@ -141,11 +138,7 @@ I'm currently open to national and international internship opportunities where 
 
 ## Let's Connect
 
-<a href="mailto:erueda.data@gmail.com">
-  <img src="https://img.shields.io/badge/Professional%20Email-350E1C?style=for-the-badge&logo=gmail&logoColor=F3E9DC" alt="Professional email"/>
-</a>
-
-**Email:** erueda.data@gmail.com
+[![Email](https://img.shields.io/badge/erueda.data%40gmail.com-350E1C?style=for-the-badge&logo=gmail&logoColor=F3E9DC)](mailto:erueda.data@gmail.com)
 
 ---
 
