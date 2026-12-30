@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+
+  <rect width="600" height="330" rx="8" fill="#F3E9DC"/>
+  <path d="M8 0 H592 Q600 0 600 8 V112 H0 V8 Q0 0 8 0" fill="#350E1C"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="26" y="32" font-size="12" letter-spacing="2" fill="#E5B8C4">COMPUTER VISION</text>
+    <text x="574" y="32" font-size="15" text-anchor="end" fill="#E5B8C4">02</text>
+
+    <text x="26" y="82" font-family="Georgia, serif" font-size="36" fill="#F3E9DC">Pick &amp; Pay</text>
+
+    <g font-size="19" fill="#350E1C">
+      <text x="26" y="148">Smart checkout prototype integrating</text>
+      <text x="26" y="175">object detection, temporal stabilization</text>
+      <text x="26" y="202">and virtual shopping cart management.</text>
+    </g>
+
+    <g font-size="14" fill="#795060">
+      <text x="26" y="241">Python · YOLOv10 · OpenCV · PyTorch</text>
+      <text x="26" y="262">Computer Vision · Unit Testing</text>
+    </g>
+
+    <path d="M26 280 H574" stroke="#CBB0B8"/>
+
+    <text x="26" y="309" font-size="16" font-weight="bold" fill="#350E1C">Explore project</text>
+    <text x="574" y="309" font-size="23" text-anchor="end" fill="#350E1C">↗</text>
+
+  </g>
+</svg>
